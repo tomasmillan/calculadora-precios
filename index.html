@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de precios</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Calculadora de precios</h1>
+
+    <form id="form-precio">
+        <label for="producto">Producto</label>
+        <input type="text" id="producto" value="Lámpara luna 3D" required>
+
+        <label for="costo_dropi">Costo en Dropi ($)</label>
+        <input type="number" id="costo_dropi" value="15900" min="0" step="any" required>
+
+        <label for="envio">Envío ($)</label>
+        <input type="number" id="envio" value="16000" min="0" step="any">
+
+        <label for="publicidad">Publicidad por venta ($)</label>
+        <input type="number" id="publicidad" value="10000" min="0" step="any">
+
+        <label for="comision_tn">Comisión Tiendanube (%)</label>
+        <input type="number" id="comision_tn" value="2" min="0" max="99" step="any">
+
+        <label for="comision_mp">Comisión Mercado Pago (%)</label>
+        <input type="number" id="comision_mp" value="7" min="0" max="99" step="any">
+
+        <label for="tipo_margen">Calcular el margen sobre</label>
+        <select id="tipo_margen">
+            <option value="precio">El precio de venta</option>
+            <option value="costo">El costo de Dropi</option>
+        </select>
+
+        <label for="margen">Margen deseado (%)</label>
+        <input type="number" id="margen" value="20" min="1" max="99" step="any" required>
+
+        <button type="submit" id="btn-calcular">Calcular precio</button>
+    </form>
+
+    <p id="estado"></p>
+
+    <section id="resultado" hidden>
+        <h2 id="res-producto"></h2>
+        <p>Precio de venta: <strong id="res-precio"></strong></p>
+        <p>Costos: <span id="res-costos"></span></p>
+        <p>Comisiones: <span id="res-comisiones"></span></p>
+        <p>Ganancia por venta: <strong id="res-ganancia"></strong></p>
+        <p>Margen real sobre el precio: <strong id="res-margen"></strong></p>
+
+        <button type="button" id="btn-opinion">¿Es competitivo? Preguntarle a la IA</button>
+        <ul id="opinion"></ul>
+    </section>
+
+    <section id="historial">
+        <h2>Productos calculados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Ganancia</th>
+                    <th>Margen</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-productos"></tbody>
+        </table>
+    </section>
+</body>
+</html>

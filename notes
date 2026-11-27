@@ -1,0 +1,15 @@
+Costos por venta   = costo Dropi + envío + publicidad
+                   = 15.900 + 16.000 + 10.000 = 41.900
+
+Ganancia deseada   = costo Dropi × margen deseado
+                   = 15.900 × 0,50 = 7.950
+
+Precio de venta    = (costos + ganancia deseada) / (1 − comisiones)
+                   = (41.900 + 7.950) / 0,91 = 54.780,22
+
+Ganancia real      = precio − comisiones − costos
+                   = 54.780,22 − 4.930,22 − 41.900 = 7.950 ✓
+
+Margen real        = ganancia / precio × 100 = 14,5%
+
+Precio = costos / (1 − comisiones − margen deseado)
