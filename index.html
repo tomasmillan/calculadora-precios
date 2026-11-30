@@ -43,13 +43,15 @@
 
     <p id="estado"></p>
 
-    <section id="resultado" hidden>
+       <section id="resultado" hidden>
         <h2 id="res-producto"></h2>
-        <p>Precio de venta: <strong id="res-precio"></strong></p>
-        <p>Costos: <span id="res-costos"></span></p>
-        <p>Comisiones: <span id="res-comisiones"></span></p>
-        <p>Ganancia por venta: <strong id="res-ganancia"></strong></p>
-        <p>Margen real sobre el precio: <strong id="res-margen"></strong></p>
+        <table class="tabla-resultado">
+            <tr><td>Costos</td><td id="res-costos"></td></tr>
+            <tr><td>Comisiones</td><td id="res-comisiones"></td></tr>
+            <tr><td>Ganancia por venta</td><td id="res-ganancia"></td></tr>
+            <tr><td>Margen real</td><td id="res-margen"></td></tr>
+            <tr class="destacado"><td>Precio de venta</td><td id="res-precio"></td></tr>
+        </table>
 
         <button type="button" id="btn-opinion">¿Es competitivo? Preguntarle a la IA</button>
         <ul id="opinion"></ul>
