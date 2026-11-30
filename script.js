@@ -6,6 +6,7 @@ const seccionResultado = document.getElementById('resultado');
 const btnOpinion = document.getElementById('btn-opinion');
 const opinion = document.getElementById('opinion');
 const tabla = document.getElementById('tabla-productos');
+document.getElementById('anio').textContent = new Date().getFullYear();
 
 let ultimoResultado = null;
 

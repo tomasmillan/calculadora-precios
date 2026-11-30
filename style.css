@@ -183,13 +183,19 @@ th {
 }
 footer {
     margin-top: 48px;
-    padding-top: 24px;
-    border-top: 1px solid var(--tarjeta);
+    padding: 24px 0;
+    border-top: 1px solid var(--linea);
     display: flex;
     justify-content: space-between;
+    align-items: center;
     flex-wrap: wrap;
     gap: 12px;
     font-size: 0.85rem;
+    color: var(--suave);
+}
+
+footer p {
+    margin: 0;
     color: var(--suave);
 }
 
@@ -201,6 +207,7 @@ footer nav {
 footer a {
     color: var(--suave);
     text-decoration: none;
+    transition: color 0.15s;
 }
 
 footer a:hover {
