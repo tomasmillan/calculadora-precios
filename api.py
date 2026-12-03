@@ -14,11 +14,13 @@ client = anthropic.Anthropic(timeout=30, max_retries=1)
 app = FastAPI(title="Calculadora de precios")
 
 
+
 class DatosProducto(BaseModel):
     producto: str = Field(..., min_length=2, max_length=100)
     costo_dropi: float = Field(..., gt=0)
     envio: float = Field(0, ge=0)
     publicidad: float = Field(0, ge=0)
+    fulfillment: float = Field(0, ge=0)
     comision_tn: float = Field(2, ge=0, lt=100)
     comision_mp: float = Field(7, ge=0, lt=100)
     margen: float = Field(..., gt=0, lt=100)
@@ -59,6 +61,7 @@ def calcular_precio(datos: DatosProducto):
         costo_dropi=datos.costo_dropi,
         envio=datos.envio,
         publicidad=datos.publicidad,
+        fulfillment=datos.fulfillment,
         comision_tn=comision_tn,
         comision_mp=comision_mp,
         margen=margen,

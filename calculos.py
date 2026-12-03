@@ -1,5 +1,5 @@
-def costos_por_venta(costo_dropi, envio, publicidad):
-    return costo_dropi + envio + publicidad
+def costos_por_venta(costo_dropi, envio, publicidad, fulfillment):
+    return costo_dropi + envio + publicidad + fulfillment
 
 
 def total_comisiones(comision_tn, comision_mp):
@@ -23,8 +23,8 @@ def margen_real(ganancia, precio):
     return ganancia / precio * 100
 
 
-def calcular(costo_dropi, envio, publicidad, comision_tn, comision_mp, margen, tipo_margen):
-    costos = costos_por_venta(costo_dropi, envio, publicidad)
+def calcular(costo_dropi, envio, publicidad, fulfillment, comision_tn, comision_mp, margen, tipo_margen):
+    costos = costos_por_venta(costo_dropi, envio, publicidad, fulfillment)
     comisiones = total_comisiones(comision_tn, comision_mp)
 
     if tipo_margen == "costo":

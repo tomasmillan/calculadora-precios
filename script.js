@@ -23,6 +23,7 @@ form.addEventListener('submit', async (evento) => {
         costo_dropi: leerNumero('costo_dropi'),
         envio: leerNumero('envio'),
         publicidad: leerNumero('publicidad'),
+        fulfillment: leerNumero('fulfillment'),
         comision_tn: leerNumero('comision_tn'),
         comision_mp: leerNumero('comision_mp'),
         margen: leerNumero('margen'),
